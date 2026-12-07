@@ -1,0 +1,11 @@
+{
+  "name": "tanya-nalo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Widget chat AI ringan untuk situs statis: Cloudflare Pages Functions + Workers AI, dengan FAQ cadangan.",
+  "license": "MIT",
+  "author": "JekDev (https://github.com/jekdev-id)",
+  "type": "module",
+  "scripts": { "test": "node --test test/chat.test.mjs", "dev": "npx wrangler pages dev public --ai AI" },
+  "devDependencies": { "wrangler": "^4.170.0" }
+}
